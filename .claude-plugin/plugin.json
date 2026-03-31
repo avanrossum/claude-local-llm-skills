@@ -1,0 +1,12 @@
+{
+  "name": "claude-local-llm-skills",
+  "description": "Offload boilerplate, summarization, and simple analysis tasks to a local or remote LLM (via LM Studio) to reduce Claude token usage",
+  "version": "1.0.0",
+  "author": {
+    "name": "Alexander vanRossum",
+    "url": "https://github.com/alexvanrossum"
+  },
+  "repository": "https://github.com/avanrossum/claude-local-llm-skills",
+  "license": "MIT",
+  "keywords": ["llm", "lm-studio", "offloading", "token-management", "local-llm"]
+}
